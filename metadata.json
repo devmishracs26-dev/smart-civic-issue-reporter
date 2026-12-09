@@ -1,0 +1,6 @@
+{
+  "name": "Smart Civic Issue Reporter",
+  "description": "Campus and municipal civic issue reporting ledger with interactive pin mapping, resident following, and staff triage dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
